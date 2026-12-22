@@ -1,0 +1,461 @@
+/* Shared styles for the portfolio and its sub pages. */
+
+:root {
+  --paper: #edf1f4;
+  --paper-raised: #f8fafb;
+  --ink: #14263a;
+  --muted: #4f6377;
+  --line: #c9d3dc;
+  --cross: #2557d6;
+  --nought: #c2255c;
+  --active: #f7d774;
+
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui,
+    -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  --measure: 66ch;
+  --page: 68rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--cross);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cross);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.wrap {
+  width: min(100% - 3rem, var(--page));
+  margin-inline: auto;
+}
+
+/* Site header */
+
+.site-header {
+  padding-block: 1.5rem;
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.6rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav svg {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.brand {
+  white-space: nowrap;
+}
+
+/* On phones the links show only their logos; the labels stay for screen readers. */
+@media (max-width: 480px) {
+  .site-nav {
+    gap: 1.25rem;
+  }
+
+  .site-nav svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .nav-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+/* Home: hero */
+
+.hero {
+  padding-block: 3rem 4.5rem;
+}
+
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero h1 {
+  margin: 0 0 1.25rem;
+  max-width: 14ch;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.hero p {
+  margin: 0;
+  max-width: 38ch;
+  color: var(--muted);
+  font-size: 1.25rem;
+}
+
+/* The ultimate tic-tac-toe board */
+
+.board {
+  width: 100%;
+  max-width: 24rem;
+  justify-self: end;
+  overflow: visible;
+}
+
+.board .big {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.board .mini {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.board .active {
+  fill: var(--active);
+  opacity: 0.55;
+}
+
+.board .mark {
+  fill: none;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+}
+
+.board .x {
+  stroke: var(--cross);
+}
+
+.board .o {
+  stroke: var(--nought);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .board .mark {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 0.28s ease-out forwards;
+    animation-delay: calc(0.35s + var(--i) * 0.14s);
+  }
+
+  .board .active {
+    opacity: 0;
+    animation: appear 0.5s ease-out forwards;
+    animation-delay: calc(0.35s + 16 * 0.14s);
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes appear {
+  to {
+    opacity: 0.55;
+  }
+}
+
+/* Home: projects */
+
+.projects {
+  padding-block: 3.5rem 4rem;
+  background: var(--paper-raised);
+  border-top: 1px solid var(--line);
+}
+
+.projects h2 {
+  margin: 0 0 2rem;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.project:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.project-icon {
+  display: block;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1rem;
+  object-fit: cover;
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+.project h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.project h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.project h3 a:hover {
+  text-decoration: underline;
+}
+
+.section-intro {
+  margin: -1rem 0 2rem;
+  max-width: var(--measure);
+  color: var(--muted);
+}
+
+.project .project-dates {
+  /* The reading-width limit on .project p is meant for descriptions, not this line. */
+  max-width: none;
+  margin: 0 0 0.6rem;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/*
+  School projects put the date, class and team side by side on this line.
+  Every part gets a divider on its left; the line is shifted left by one
+  divider's width and that strip is clipped, so a row never starts with one.
+*/
+.project .project-dates:has(> span) {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 0.15rem;
+  margin-left: calc(-0.75rem - 1px);
+  clip-path: inset(0 0 0 calc(0.75rem + 1px));
+}
+
+.project-dates > span {
+  margin-right: 0.75rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--line);
+}
+
+.project p {
+  margin: 0 0 0.9rem;
+  max-width: var(--measure);
+  color: var(--muted);
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+}
+
+.tag {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+/* Footer */
+
+.site-footer {
+  padding-block: 2rem 3rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Long-form text pages (privacy policy) */
+
+.doc {
+  padding-block: 2rem 4rem;
+}
+
+.doc .wrap {
+  max-width: var(--measure);
+}
+
+.doc-back {
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.doc h1 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.doc-sub {
+  margin: 0 0 2.5rem;
+  color: var(--muted);
+}
+
+.doc h2 {
+  margin: 2.25rem 0 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.doc p,
+.doc li {
+  line-height: 1.65;
+}
+
+.doc ul {
+  padding-left: 1.25rem;
+}
+
+.doc li + li {
+  margin-top: 0.35rem;
+}
+
+/* Small screens */
+
+@media (max-width: 760px) {
+  .hero {
+    padding-block: 1.5rem 3rem;
+  }
+
+  .hero .wrap {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .board {
+    justify-self: start;
+    max-width: 19rem;
+  }
+
+  .project {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .project-icon {
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 0.75rem;
+  }
+}

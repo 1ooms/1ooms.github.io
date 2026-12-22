@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lukas Ooms portfolio</title>
+  <meta name="description" content="Side projects and a selection of school projects by Lukas Ooms.">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">Ω</span>Lukas Ooms</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="https://github.com/1ooms">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span class="nav-label">GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/lukas-ooms/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span class="nav-label">LinkedIn</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Hobby projects and coursework.</h1>
+          <p>I'm Lukas. Here's an overview of what I built for fun, from mobile games to open source libraries. Further down are a few projects from my computer science studies at Hogeschool Leiden.</p>
+        </div>
+
+        <!-- An ultimate tic-tac-toe game in progress. The highlighted board is where the next move must go. -->
+        <svg class="board" viewBox="-4 -4 308 308" role="img" aria-label="An ultimate tic-tac-toe board with a game in progress">
+          <rect class="active" x="6" y="206" width="88" height="88" rx="8"/>
+          <path class="mini" d="M38.0 14.0v72.0M14.0 38.0h72.0M62.0 14.0v72.0M14.0 62.0h72.0M138.0 14.0v72.0M114.0 38.0h72.0M162.0 14.0v72.0M114.0 62.0h72.0M238.0 14.0v72.0M214.0 38.0h72.0M262.0 14.0v72.0M214.0 62.0h72.0M38.0 114.0v72.0M14.0 138.0h72.0M62.0 114.0v72.0M14.0 162.0h72.0M138.0 114.0v72.0M114.0 138.0h72.0M162.0 114.0v72.0M114.0 162.0h72.0M238.0 114.0v72.0M214.0 138.0h72.0M262.0 114.0v72.0M214.0 162.0h72.0M38.0 214.0v72.0M14.0 238.0h72.0M62.0 214.0v72.0M14.0 262.0h72.0M138.0 214.0v72.0M114.0 238.0h72.0M162.0 214.0v72.0M114.0 262.0h72.0M238.0 214.0v72.0M214.0 238.0h72.0M262.0 214.0v72.0M214.0 262.0h72.0"/>
+          <path class="big" d="M100 2v296M200 2v296M2 100h296M2 200h296"/>
+          <path class="mark x" style="--i:0" pathLength="1" d="M143.5 143.5L156.5 156.5M156.5 143.5L143.5 156.5"/>
+          <circle class="mark o" style="--i:1" pathLength="1" cx="174.0" cy="126.0" r="7.1"/>
+          <path class="mark x" style="--i:2" pathLength="1" d="M243.5 43.5L256.5 56.5M256.5 43.5L243.5 56.5"/>
+          <circle class="mark o" style="--i:3" pathLength="1" cx="126.0" cy="150.0" r="7.1"/>
+          <path class="mark x" style="--i:4" pathLength="1" d="M19.5 119.5L32.5 132.5M32.5 119.5L19.5 132.5"/>
+          <circle class="mark o" style="--i:5" pathLength="1" cx="50.0" cy="50.0" r="7.1"/>
+          <path class="mark x" style="--i:6" pathLength="1" d="M167.5 167.5L180.5 180.5M180.5 167.5L167.5 180.5"/>
+          <circle class="mark o" style="--i:7" pathLength="1" cx="226.0" cy="226.0" r="7.1"/>
+          <path class="mark x" style="--i:8" pathLength="1" d="M19.5 19.5L32.5 32.5M32.5 19.5L19.5 32.5"/>
+          <circle class="mark o" style="--i:9" pathLength="1" cx="74.0" cy="74.0" r="7.1"/>
+          <path class="mark x" style="--i:10" pathLength="1" d="M243.5 243.5L256.5 256.5M256.5 243.5L243.5 256.5"/>
+          <circle class="mark o" style="--i:11" pathLength="1" cx="126.0" cy="126.0" r="7.1"/>
+          <path class="mark x" style="--i:12" pathLength="1" d="M19.5 67.5L32.5 80.5M32.5 67.5L19.5 80.5"/>
+          <circle class="mark o" style="--i:13" pathLength="1" cx="74.0" cy="226.0" r="7.1"/>
+          <path class="mark x" style="--i:14" pathLength="1" d="M267.5 19.5L280.5 32.5M280.5 19.5L267.5 32.5"/>
+          <circle class="mark o" style="--i:15" pathLength="1" cx="226.0" cy="74.0" r="7.1"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Hobby projects</h2>
+
+        <!--
+          To add a project, copy one <li class="project"> block below and change its
+          logo, name, dates, description, tags and repository link. Put the logo in
+          assets/projects/ as a square image (256 x 256 px is plenty). Dates use
+          <time datetime="YYYY-MM">; write "present" for projects you're still working on.
+        -->
+        <ul class="project-list">
+          <li class="project">
+            <img class="project-icon" src="assets/projects/ultimate-tic-tac-toe.png" alt="" width="256" height="256">
+            <div>
+              <h3><a href="https://github.com/1ooms/UltimateTicTacToe">Ultimate Tic Tac Toe</a></h3>
+              <p class="project-dates"><time datetime="2025-05">May 2025</time> – present</p>
+              <p>An Android app built with Flutter and published to the Google Play Store. This version of Tic Tac Toe consists of nine small boards inside one big board, where every move decides which board your opponent plays next.</p>
+              <ul class="project-meta">
+                <li class="tag">Flutter</li>
+                <li class="tag">Android</li>
+                <li class="tag">Firebase</li>
+                <li class="tag">Game</li>
+                <li><a href="https://github.com/1ooms/UltimateTicTacToe">View repository</a></li>
+                <li><a href="https://play.google.com/store/apps/details?id=com.ohms.tictactoe">Get it on Google Play</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/slack-block-kit-dotnet.png" alt="" width="256" height="256">
+            <div>
+              <h3><a href="https://github.com/1ooms/slack-block-kit-dotnet">SlackBlockKit</a></h3>
+              <p class="project-dates"><time datetime="2026-01">January 2026</time> – present</p>
+              <p>A strongly typed .NET library for building Slack Block Kit messages and modals in C#. It covers every block and element in Slack's reference, and catches invalid layouts at compile time or when an object is created, before Slack's API rejects them.</p>
+              <ul class="project-meta">
+                <li class="tag">C#</li>
+                <li class="tag">.NET</li>
+                <li class="tag">Library</li>
+                <li><a href="https://github.com/1ooms/slack-block-kit-dotnet">View repository</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/bfmv-fandom-editing.png" alt="" width="256" height="256">
+            <div>
+              <h3><a href="https://github.com/1ooms/bfmv-fandom-editing">BFMV Fandom Editor</a></h3>
+              <p class="project-dates"><time datetime="2024-05">May 2024</time> (maintaining currently)</p>
+              <p>A bot that keeps the live statistics on every song page of the Bullet For My Valentine Fandom wiki up to date. It runs daily on GitHub Actions, reads each song's play count and first and latest performances from setlist.fm, and rewrites the page's `Live` section.</p>
+              <ul class="project-meta">
+                <li class="tag">Python</li>
+                <li class="tag">Bot</li>
+                <li class="tag">Web scraping</li>
+                <li><a href="https://github.com/1ooms/bfmv-fandom-editing">View repository</a></li>
+                <li><a href="https://bfmv.fandom.com/wiki/Bullet_For_My_Valentine_Wiki">Visit the wiki</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="projects school" aria-labelledby="school-title">
+      <div class="wrap">
+        <h2 id="school-title">School projects</h2>
+        <p class="section-intro">I am a fourth-year Information Technology student, specialized in Software Engineering, at Hogeschool Leiden. This is an overview of school projects I am particularly proud of. These repositories are private because of privacy rules, though you can email me to request access to one.</p>
+
+        <!--
+          School projects all use the Hogeschool Leiden logo. "Class" holds the
+          class name; the team line counts the people who worked on it besides me.
+        -->
+        <ul class="project-list">
+          <li class="project">
+            <img class="project-icon" src="assets/projects/hogeschool-leiden.svg" alt="" width="256" height="256">
+            <div>
+              <h3>TikTop</h3>
+              <p class="project-dates"><span><time datetime="2026-03">March 2026</time> – <time datetime="2026-07">July 2026</time></span><span>Class: Software Engineering (Professional Profile)</span><span>Group assignment with 4 others</span></p>
+              <p>A short-form video platform in the style of TikTok, built from twelve microservices. Users upload, watch and interact with videos, edit their profiles and message each other in a React web app. Behind an API gateway, services written in various languages and frameworks handle accounts, video uploads and streaming, recommendations, messaging and AI tagging of video content, talking to each other through RabbitMQ.<br><br>I personally worked on services written in Spring Boot, Go, Python and Rust, as well as the React web app.</p>
+              <ul class="project-meta">
+                <li class="tag">Microservices</li>
+                <li class="tag">React</li>
+                <li class="tag">RabbitMQ</li>
+                <li class="tag">Docker</li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/hogeschool-leiden.svg" alt="" width="256" height="256">
+            <div>
+              <h3>Meet de Mees</h3>
+              <p class="project-dates"><span><time datetime="2025-03">March 2025</time> – <time datetime="2025-07">July 2025</time></span><span>Class: UX Advanced</span><span>Group assignment with 4 others</span></p>
+              <p>A citizen science platform for research on nest boxes. Volunteers use a Flutter app to register nest boxes, follow their tasks, pack and hand in samples at collection points, and keep up with news and statistics. Researchers manage projects, forms, FAQs and newsletters in a Vue web app, backed by a Spring Boot API and Firebase.</p>
+              <ul class="project-meta">
+                <li class="tag">Flutter</li>
+                <li class="tag">Vue</li>
+                <li class="tag">Spring Boot</li>
+                <li class="tag">Firebase</li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/hogeschool-leiden.svg" alt="" width="256" height="256">
+            <div>
+              <h3>Trash sorting game</h3>
+              <p class="project-dates"><span><time datetime="2025-01">January 2025</time></span><span>Class: Serious Gaming</span><span>Group assignment with 3 others</span></p>
+              <p>A 2D game about cleaning up a polluted beach. Sort the trash that washes ashore into the right bins across levels with different obstacles, racing against the clock.</p>
+              <ul class="project-meta">
+                <li class="tag">Unity</li>
+                <li class="tag">C#</li>
+                <li class="tag">Game</li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/hogeschool-leiden.svg" alt="" width="256" height="256">
+            <div>
+              <h3>Front desk dashboard and chatbot</h3>
+              <p class="project-dates"><span><time datetime="2024-11">November 2024</time> – <time datetime="2025-01">January 2025</time></span><span>Class: Data Advanced</span><span>Group assignment with 4 others</span></p>
+              <p>Proof of concept solutions to help lower the workload of a hospital department's front desk. A Power BI dashboard shows patient no-shows, workload and phone traffic. An AI chatbot, set up with a system prompt we wrote, answers patients' questions in several languages. We backed both with research, design principles and an advice report for the client.</p>
+              <ul class="project-meta">
+                <li class="tag">Power BI</li>
+                <li class="tag">Prompt engineering</li>
+                <li class="tag">Business intelligence</li>
+              </ul>
+            </div>
+          </li>
+          <li class="project">
+            <img class="project-icon" src="assets/projects/hogeschool-leiden.svg" alt="" width="256" height="256">
+            <div>
+              <h3>Music genre predictor</h3>
+              <p class="project-dates"><span><time datetime="2024-10">October 2024</time> – <time datetime="2025-01">January 2025</time></span><span>Class: Code Exploration Lab</span><span>Solo assignment</span></p>
+              <p>A Shiny web app in R that predicts a song's genre. Upload an audio file, and it extracts audio features and classifies them with a neural network trained on a large music dataset, picking from the ten most common genres with about 70% accuracy. The app also lets you explore the dataset, the genres and the model's training results.</p>
+              <ul class="project-meta">
+                <li class="tag">R</li>
+                <li class="tag">Shiny</li>
+                <li class="tag">Machine learning</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Lukas Ooms portfolio</p>
+      <p><a href="mailto:ljp.ooms@gmail.com">ljp.ooms@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
